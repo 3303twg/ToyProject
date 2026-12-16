@@ -7,6 +7,7 @@ public class Test : MonoBehaviour
     private void Awake()
     {
         sr = GetComponent<SpriteRenderer>();
+        
     }
     public void Log()
     {
